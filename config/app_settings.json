@@ -1,0 +1,12 @@
+{
+  "app_name": "Finance AI Manager",
+  "version": "2.0.0",
+  "default_theme": "light",
+  "default_currency": "Toman",
+  "log_level": "INFO",
+  "log_json": false,
+  "cache_analytics": true,
+  "lazy_load_views": true,
+  "max_log_size_mb": 5,
+  "max_log_backups": 5
+}

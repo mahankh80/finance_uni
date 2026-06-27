@@ -1,0 +1,14 @@
+.env
+data/ai_config.json
+data/ml_models/
+data/backups/
+data/logs/
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/output/
+*.spec.bak
+config/ai_settings.json
